@@ -1,0 +1,15 @@
+{
+  "name": "simple-matrix-node",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "matrix-js-sdk": "^39.4.0"
+  }
+}
